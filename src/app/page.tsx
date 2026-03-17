@@ -9,7 +9,7 @@ import BeforeAfter from "@/components/sections/BeforeAfter";
 import Portfolio from "@/components/sections/Portfolio";
 import HowItWorks from "@/components/sections/HowItWorks";
 import RoiCalculator from "@/components/sections/RoiCalculator";
-import VideoTestimonial from "@/components/sections/VideoTestimonial";
+
 import Testimonials from "@/components/sections/Testimonials";
 import Guarantees from "@/components/sections/Guarantees";
 import Comparison from "@/components/sections/Comparison";
@@ -37,7 +37,6 @@ export default function Home() {
       <Portfolio />
       <HowItWorks />
       <RoiCalculator />
-      <VideoTestimonial />
       <Testimonials />
       <Guarantees />
       <Comparison />
