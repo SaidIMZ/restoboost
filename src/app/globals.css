@@ -1,0 +1,240 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body text-dark antialiased bg-white;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-bold tracking-tight;
+  }
+
+  /* Prevent inline SVGs from expanding to fill containers */
+  svg {
+    @apply shrink-0;
+  }
+}
+
+@layer components {
+  .section-container {
+    @apply max-w-[1312px] mx-auto px-6;
+  }
+
+  .deck-card {
+    @apply bg-white rounded-xl border border-deck-gray-200 p-8 transition-all duration-300;
+  }
+
+  .deck-card:hover {
+    @apply shadow-deck;
+  }
+
+  .deck-blur-circle {
+    @apply absolute rounded-full pointer-events-none;
+    filter: blur(64px);
+  }
+
+  /* Grain/noise texture overlay */
+  .grain-overlay {
+    position: relative;
+  }
+  .grain-overlay::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.03;
+    pointer-events: none;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 256px 256px;
+    z-index: 1;
+  }
+
+  /* 3D perspective container */
+  .perspective-container {
+    perspective: 1200px;
+    perspective-origin: center;
+  }
+
+  /* 3D card base */
+  .card-3d {
+    transform-style: preserve-3d;
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .card-3d:hover {
+    transform: rotateY(-3deg) rotateX(3deg) translateY(-8px);
+  }
+
+  /* 3D floating element */
+  .float-3d {
+    transform-style: preserve-3d;
+    animation: float3d 8s ease-in-out infinite;
+  }
+
+  /* Decorative fork/knife separator */
+  .separator-fork::before {
+    content: "";
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #D4A574, transparent);
+    margin: 0 auto 1.5rem;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* -------- Animations -------- */
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+.animate-blink {
+  animation: blink 1.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* 3D floating with rotation */
+@keyframes float3d {
+  0%, 100% {
+    transform: translateY(0) rotateX(0deg) rotateY(0deg);
+  }
+  25% {
+    transform: translateY(-8px) rotateX(2deg) rotateY(-2deg);
+  }
+  50% {
+    transform: translateY(-14px) rotateX(-1deg) rotateY(3deg);
+  }
+  75% {
+    transform: translateY(-6px) rotateX(1.5deg) rotateY(-1deg);
+  }
+}
+
+/* Steam / smoke animation */
+@keyframes steam {
+  0% {
+    transform: translateY(0) scaleX(1);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(-40px) scaleX(1.4);
+    opacity: 0.3;
+  }
+  100% {
+    transform: translateY(-80px) scaleX(2);
+    opacity: 0;
+  }
+}
+.animate-steam {
+  animation: steam 3s ease-out infinite;
+}
+.animate-steam-delay {
+  animation: steam 3.5s ease-out infinite 0.8s;
+}
+.animate-steam-delay-2 {
+  animation: steam 4s ease-out infinite 1.6s;
+}
+
+/* Subtle plate-serving bounce */
+@keyframes serve {
+  0% {
+    transform: translateY(30px) scale(0.95);
+    opacity: 0;
+  }
+  60% {
+    transform: translateY(-4px) scale(1.01);
+    opacity: 1;
+  }
+  80% {
+    transform: translateY(2px) scale(0.995);
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* Shimmer effect for gold elements */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+.animate-shimmer {
+  background-size: 200% auto;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Card shimmer / hover glare sweep */
+@keyframes shimmer-sweep {
+  0% { transform: translateX(-100%) rotate(12deg); }
+  100% { transform: translateX(200%) rotate(12deg); }
+}
+.shimmer-hover {
+  position: relative;
+  overflow: hidden;
+}
+.shimmer-hover::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 50%;
+  height: 200%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255,255,255,0.08) 40%,
+    rgba(255,255,255,0.15) 50%,
+    rgba(255,255,255,0.08) 60%,
+    transparent 100%
+  );
+  transform: translateX(-100%) rotate(12deg);
+  pointer-events: none;
+  z-index: 2;
+  transition: none;
+}
+.shimmer-hover:hover::before {
+  animation: shimmer-sweep 0.8s ease-out forwards;
+}
+
+/* Smooth blur-in entrance for sections */
+@keyframes blur-in {
+  0% {
+    opacity: 0;
+    filter: blur(8px);
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
