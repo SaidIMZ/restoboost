@@ -2,12 +2,11 @@
 
 import { motion } from "framer-motion";
 import { fadeUp } from "@/lib/animations";
-import AnimatedCounter from "@/components/ui/AnimatedCounter";
 
 const stats = [
-  { value: 27, suffix: "", label: "restaurants livr\u00e9s" },
-  { value: 48, suffix: "h", label: "de d\u00e9lai moyen" },
-  { value: 100, suffix: "%", label: "de satisfaction" },
+  { value: "48h", label: "délai de livraison garanti" },
+  { value: "30 jours", label: "satisfait ou remboursé" },
+  { value: "100%", label: "sites optimisés mobile" },
 ];
 
 export default function SocialProof() {
@@ -24,7 +23,7 @@ export default function SocialProof() {
           {stats.map((stat) => (
             <div key={stat.label} className="text-center px-8 lg:px-14 py-3 sm:py-0">
               <div className="text-3xl md:text-4xl font-heading font-extrabold bg-gradient-to-r from-primary to-gold bg-clip-text text-transparent">
-                <AnimatedCounter target={stat.value} suffix={stat.suffix} />
+                {stat.value}
               </div>
               <p className="text-deck-gray-500 text-sm mt-1">{stat.label}</p>
             </div>

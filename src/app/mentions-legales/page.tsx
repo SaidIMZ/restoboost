@@ -32,8 +32,8 @@ export default function MentionsLegales() {
               <li><strong>SIRET :</strong> 000 000 000 00000</li>
               <li><strong>RCS :</strong> Paris</li>
               <li><strong>Siège social :</strong> 1 rue de la Paix, 75001 Paris</li>
-              <li><strong>Email :</strong> contact@restoboost.fr</li>
-              <li><strong>Téléphone :</strong> 01 23 45 67 89</li>
+              <li><strong>Email :</strong> contact.restoboost@gmail.com</li>
+              <li><strong>Téléphone :</strong> 07 67 85 71 05</li>
             </ul>
           </section>
 

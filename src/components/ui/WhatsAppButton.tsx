@@ -18,7 +18,7 @@ export default function WhatsAppButton() {
       </motion.span>
 
       <motion.a
-        href="https://wa.me/33123456789"
+        href="https://wa.me/33767857105"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Nous contacter sur WhatsApp"

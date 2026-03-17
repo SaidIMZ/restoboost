@@ -24,9 +24,9 @@ export const HERO = {
     "Satisfait ou remboursé 30 jours",
   ],
   stats: [
-    { value: "+40%", label: "de réservations en moyenne" },
-    { value: "48h", label: "pour être en ligne" },
-    { value: "350+", label: "restaurants accompagnés" },
+    { value: "48h", label: "délai de livraison garanti" },
+    { value: "30 jours", label: "satisfait ou remboursé" },
+    { value: "100%", label: "sites optimisés mobile" },
   ],
   portfolioSites: [
     { name: "La Table d'Or", type: "Gastronomique", url: "/demo/la-table-dor", image: "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&q=80" },

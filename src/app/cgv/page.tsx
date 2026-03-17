@@ -99,7 +99,7 @@ export default function CGV() {
             <h2 className="text-xl font-heading font-bold text-dark mb-3">8. Résiliation du service de maintenance</h2>
             <p>
               Le service de maintenance est sans engagement. Le Client peut résilier à tout moment
-              avec un préavis de 30 jours par email à <a href="mailto:contact@restoboost.fr" className="text-primary hover:underline">contact@restoboost.fr</a>.
+              avec un préavis de 30 jours par email à <a href="mailto:contact.restoboost@gmail.com" className="text-primary hover:underline">contact.restoboost@gmail.com</a>.
               Aucun remboursement de la période en cours n&apos;est effectué.
             </p>
           </section>

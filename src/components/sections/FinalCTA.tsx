@@ -172,9 +172,9 @@ export default function FinalCTA() {
               <div>
                 <h4 className="text-white font-semibold text-sm mb-4">Contact</h4>
                 <ul className="space-y-2.5">
-                  <li><a href="tel:+33123456789" className="text-white/50 hover:text-white/80 text-sm transition-colors">01 23 45 67 89</a></li>
-                  <li><a href="mailto:contact@restoboost.fr" className="text-white/50 hover:text-white/80 text-sm transition-colors">contact@restoboost.fr</a></li>
-                  <li><a href="https://wa.me/33123456789" className="text-white/50 hover:text-white/80 text-sm transition-colors">WhatsApp</a></li>
+                  <li><a href="tel:+33767857105" className="text-white/50 hover:text-white/80 text-sm transition-colors">07 67 85 71 05</a></li>
+                  <li><a href="mailto:contact.restoboost@gmail.com" className="text-white/50 hover:text-white/80 text-sm transition-colors">contact.restoboost@gmail.com</a></li>
+                  <li><a href="https://wa.me/33767857105" className="text-white/50 hover:text-white/80 text-sm transition-colors">WhatsApp</a></li>
                 </ul>
               </div>
             </div>

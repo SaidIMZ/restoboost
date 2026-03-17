@@ -132,7 +132,7 @@ export default function Hero() {
                   <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-green opacity-75" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-accent-green" />
                 </span>
-                350+ restaurants nous font confiance
+                Premiers restaurants déjà accompagnés
               </span>
             </motion.div>
 
@@ -324,13 +324,13 @@ export default function Hero() {
                   <div className="mt-4 text-center">
                     <p className="text-xs text-deck-gray-400 mb-2">— ou réservez un appel de 15 min avec un expert —</p>
                     <a
-                      href="tel:+33123456789"
+                      href="tel:+33767857105"
                       className="inline-flex items-center gap-2 text-sm font-semibold text-primary hover:text-primary-dark transition-colors"
                     >
                       <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                         <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z" />
                       </svg>
-                      01 23 45 67 89
+                      07 67 85 71 05
                     </a>
                   </div>
                 </>
@@ -353,22 +353,6 @@ export default function Hero() {
               )}
             </div>
 
-            {/* Social proof under form */}
-            <motion.div
-              initial={{ opacity: 0, y: 10 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 1, duration: 0.5 }}
-              className="mt-4 flex items-center justify-center gap-3 text-sm text-deck-gray-500"
-            >
-              <div className="flex -space-x-2">
-                {["bg-amber-400", "bg-emerald-500", "bg-blue-500", "bg-rose-500"].map((c, i) => (
-                  <div key={i} className={`w-7 h-7 rounded-full ${c} border-2 border-white flex items-center justify-center text-white text-[10px] font-bold`}>
-                    {["M", "J", "S", "A"][i]}
-                  </div>
-                ))}
-              </div>
-              <span><strong className="text-dark">27 restaurants</strong> ont rejoint RestoBoost ce mois-ci</span>
-            </motion.div>
           </motion.div>
         </div>
       </div>

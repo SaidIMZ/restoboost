@@ -18,7 +18,7 @@ import FAQ from "@/components/sections/FAQ";
 import FinalCTA from "@/components/sections/FinalCTA";
 import StickyCtaBar from "@/components/ui/StickyCtaBar";
 import WhatsAppButton from "@/components/ui/WhatsAppButton";
-import ConversionToast from "@/components/ui/ConversionToast";
+
 import CookieBanner from "@/components/ui/CookieBanner";
 import ScrollProgress from "@/components/ui/ScrollProgress";
 
@@ -47,7 +47,7 @@ export default function Home() {
       {/* Floating UI elements */}
       <StickyCtaBar />
       <WhatsAppButton />
-      <ConversionToast />
+
       <CookieBanner />
     </main>
   );
